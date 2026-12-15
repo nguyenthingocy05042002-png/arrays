@@ -19,7 +19,7 @@ function showQueue(message) {
             text += (i + 1) + "." + queue[i] + (i === 0 ? "<-đến lượt" : "") + "\n";
         }
     }
-    text += "\nĐã phục vụ(" + served.length + "):" + (served.length === 0 ? "chưa có" : seved.join("."));
+    text += "\nĐã phục vụ(" + served.length + "):" + (served.length === 0 ? "chưa có" : served.join(","));
     resultElement.textContent = text;
 }
 
