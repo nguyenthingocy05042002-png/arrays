@@ -26,12 +26,12 @@ runButton.addEventListener("click", function () {
         resultElement.textContent = "Vui lòng nhập ít nhất mốt số, ngăn cách bằng dấu phẩy.";
     } else {
         // 2. Sao chép mảng trước khi sắp xếp, để giữ nguyên dãy ban đầu
-        const result = numbers.concat()
+        const result = numbers.concat();
         const mode = modeSelect.value;
         let modeName;
 
         switch (mode) {
-            case "defualt":
+            case "default":
                 result.sort();
                 modeName = "sort()mặc định";
                 break;
@@ -53,9 +53,9 @@ runButton.addEventListener("click", function () {
                 break;
         }
         let text = "Dãy ban đầu(" + numbers.length + "số);" + numbers.join(",") + "\n";
-        text += "Kết quả-" + modeName + ":" + result.join(".");
+        text += "Kết quả-" + modeName + ":" + result.join(",");
         if (skipped.length > 0) {
-            text += "\nĐã bỏ qua(không phải số):" + skipped.join(".");
+            text += "\nĐã bỏ qua(không phải số):" + skipped.join(",");
         }
         resultElement.textContent = text;
     }
